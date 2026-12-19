@@ -2,7 +2,7 @@
 
 MediConnect is a web-based hospital management platform designed to simplify access to medical resources, medicine information, blood availability, and patient-related management. It brings essential healthcare resources together through a modern and user-friendly interface.
 
-**Live Repository:** https://hospital-management-9-kdy2.onrender.com/
+**Live Repository:** https://hospital-management-ruby-omega.vercel.app
 
 ## About the Project
 
